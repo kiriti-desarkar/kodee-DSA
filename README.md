@@ -57,6 +57,7 @@ Arrays/Easy/MajorityElement/
 | 24 | 3Sum | [15](https://leetcode.com/problems/3sum/) | [Arrays/Medium/ThreeSum](Arrays/Medium/ThreeSum) | Every triplet, Hash set (fix one + Two Sum), Sort + two pointers |
 | 25 | 4Sum | [18](https://leetcode.com/problems/4sum/) | [Arrays/Medium/FourSum](Arrays/Medium/FourSum) | Every quad, Hash set (fix two + Two Sum), Sort + two pointers, k-Sum follow-up |
 | 26 | Sort Colors | [75](https://leetcode.com/problems/sort-colors/) | [Arrays/Medium/SortColors](Arrays/Medium/SortColors) | Three pointers (Dutch National Flag), Counting sort, Merge Sort |
+| 27 | Maximum Subarray | [53](https://leetcode.com/problems/maximum-subarray/) | [Arrays/Medium/MaximumSubarray](Arrays/Medium/MaximumSubarray) | Kadane's (one running total), Running total per start, Every stretch, Which-stretch follow-up |
 
 New problems are added after each episode is released.
 
