@@ -59,6 +59,9 @@ Arrays/Easy/MajorityElement/
 | 26 | Sort Colors | [75](https://leetcode.com/problems/sort-colors/) | [Arrays/Medium/SortColors](Arrays/Medium/SortColors) | Three pointers (Dutch National Flag), Counting sort, Merge Sort |
 | 27 | Maximum Subarray | [53](https://leetcode.com/problems/maximum-subarray/) | [Arrays/Medium/MaximumSubarray](Arrays/Medium/MaximumSubarray) | Kadane's (one running total), Running total per start, Every stretch, Which-stretch follow-up |
 | 28 | Next Permutation | [31](https://leetcode.com/problems/next-permutation/) | [Arrays/Medium/NextPermutation](Arrays/Medium/NextPermutation) | Dip + swap + reverse the tail, Dip + swap + sort the tail, Every arrangement |
+| 29 | Majority Element II | [229](https://leetcode.com/problems/majority-element-ii/) | [Arrays/Medium/MajorityElementII](Arrays/Medium/MajorityElementII) | Two candidates (Boyer-Moore voting), Hashing, Count every number |
+| 30 | Set Mismatch | [645](https://leetcode.com/problems/set-mismatch/) | [Arrays/Easy/SetMismatch](Arrays/Easy/SetMismatch) | Two equations (sum and sum of squares), XOR pairs cancel, Count array, Count every value |
+| 31 | Count Inversions | - | [Arrays/Medium/CountInversions](Arrays/Medium/CountInversions) | Merge sort (count across each merge), Check every pair |
 
 New problems are added after each episode is released.
 
