@@ -62,6 +62,7 @@ Arrays/Easy/MajorityElement/
 | 29 | Majority Element II | [229](https://leetcode.com/problems/majority-element-ii/) | [Arrays/Medium/MajorityElementII](Arrays/Medium/MajorityElementII) | Two candidates (Boyer-Moore voting), Hashing, Count every number |
 | 30 | Set Mismatch | [645](https://leetcode.com/problems/set-mismatch/) | [Arrays/Easy/SetMismatch](Arrays/Easy/SetMismatch) | Two equations (sum and sum of squares), XOR pairs cancel, Count array, Count every value |
 | 31 | Count Inversions | - | [Arrays/Medium/CountInversions](Arrays/Medium/CountInversions) | Merge sort (count across each merge), Check every pair |
+| 32 | Reverse Pairs | [493](https://leetcode.com/problems/reverse-pairs/) | [Arrays/Hard/ReversePairs](Arrays/Hard/ReversePairs) | Merge sort (count first, then merge), Sorted shelf + binary search, Check every pair |
 
 New problems are added after each episode is released.
 
