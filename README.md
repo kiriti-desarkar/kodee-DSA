@@ -63,6 +63,7 @@ Arrays/Easy/MajorityElement/
 | 30 | Set Mismatch | [645](https://leetcode.com/problems/set-mismatch/) | [Arrays/Easy/SetMismatch](Arrays/Easy/SetMismatch) | Two equations (sum and sum of squares), XOR pairs cancel, Count array, Count every value |
 | 31 | Count Inversions | - | [Arrays/Medium/CountInversions](Arrays/Medium/CountInversions) | Merge sort (count across each merge), Check every pair |
 | 32 | Reverse Pairs | [493](https://leetcode.com/problems/reverse-pairs/) | [Arrays/Hard/ReversePairs](Arrays/Hard/ReversePairs) | Merge sort (count first, then merge), Sorted shelf + binary search, Check every pair |
+| 33 | Maximum Product Subarray | [152](https://leetcode.com/problems/maximum-product-subarray/) | [Arrays/Medium/MaximumProductSubarray](Arrays/Medium/MaximumProductSubarray) | Carry the biggest and the smallest, One product from each end, Two loops (keep the product), Three loops |
 
 New problems are added after each episode is released.
 
