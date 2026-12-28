@@ -26,6 +26,6 @@ nums = [2, 2, 2, 2, 2],      target = 8   ->   [[2, 2, 2, 2]]
 - k-Sum: 2Sum = squeeze, 3Sum = fix one + squeeze, 4Sum = fix two + squeeze, k-Sum = fix k - 2 + squeeze. Each fixed number costs one more factor of n: O(n^(k-1)). In `kSum`, `pick > start` is the same rule as `second > first + 1`.
 - Imports not allowed in your test? Drop `import java.util.*;` and write `java.util.` before `List`, `Set`, `HashSet`, `ArrayList`, `Arrays` and `Collections`.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, Memory Pairs level 3, a mock interview with Mr. Tock, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, Memory Pairs level 3, a mock interview with Mr. Tock, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

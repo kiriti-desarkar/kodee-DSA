@@ -27,6 +27,6 @@ Two lists, both sorted. `nums1` has `m` real numbers, then `n` empty seats (Leet
 - When nobody in the second list is waiting, stop: the rest of the first list is already in place.
 - The first list can run out first. Check `first >= 0` before you read `nums1[first]`: Java crashes at spot -1, Python quietly reads the LAST number, C++ reads memory outside the list, and JavaScript reads `undefined`.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

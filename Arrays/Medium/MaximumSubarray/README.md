@@ -24,6 +24,6 @@ nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]   ->   6      (4 + -1 + 2 + 1)
 - Record before you drop, so a lone negative can still be the answer.
 - Which stretch? A new stretch starts right after a drop; a new record means the stretch you're on is the best one.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

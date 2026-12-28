@@ -24,6 +24,6 @@ nums = [2, 7, 11, 15], target = 9   ->   [0, 1]      (2 + 7 = 9)
 - Don't sort LeetCode 1: sorting scrambles the positions (and costs n log n). A yes/no "is there a pair?" can sort and squeeze.
 - The ladder: 3Sum = fix one number + Two Sum on the rest; 4Sum = fix two + Two Sum.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, the Memory Pairs game, a mock interview with Mr. Tock, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, the Memory Pairs game, a mock interview with Mr. Tock, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

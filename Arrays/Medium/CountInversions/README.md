@@ -25,6 +25,6 @@ A pair is an inversion when the bigger number comes first: `arr[first] > arr[sec
 - No pair is lost: every pair is either inside one half (counted down there) or across (counted in exactly one merge).
 - Count in a long (Java, C++): n numbers have up to n(n - 1)/2 pairs, past two billion for large n.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

@@ -25,6 +25,6 @@ nums = [2, 0, 1]            ->   [0, 1, 2]
 - Counting sort is the stepping stone: same O(n), but it reads the array twice. The three pointers do it in one read.
 - Brute: ask for the built-in sort first. When it is not allowed, Merge Sort is the fastest sort you can write from its name; compute the middle as `start + (end - start) / 2` so `start + end` cannot overflow.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

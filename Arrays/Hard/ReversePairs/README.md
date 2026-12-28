@@ -25,6 +25,6 @@ A pair is a reverse pair when the first number is **more than double** the secon
 - So split the work: while both halves are sorted and nothing moves, walk one finger over the right half for each left number; everyone it passed is a pair. The finger never steps back, so the walk is about n steps. Then merge as usual.
 - `2 * number` can overflow an int: `2L *` in Java, `2LL *` in C++.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

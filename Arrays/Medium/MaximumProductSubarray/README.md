@@ -28,6 +28,6 @@ A subarray is a run of neighbours with no gaps. Multiply its numbers to get its 
 - Multiply both first, then change them. If `biggest` changes too early, `smallest` uses the wrong one, and that same list says 216.
 - A zero wipes both. The next number starts alone.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

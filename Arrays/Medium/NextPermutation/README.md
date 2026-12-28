@@ -26,6 +26,6 @@ Change `nums` in place into the next bigger arrangement of its numbers; if it is
 - Repeats (1 5 1): an EQUAL neighbour is not a dip (`>=`) and an equal number is not bigger (`<=`).
 - Brute: 3 numbers give 3 × 2 × 1 = 6 rows, n numbers give n! rows. 100 numbers = 100! rows, so it can't pass LeetCode.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

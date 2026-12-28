@@ -26,6 +26,6 @@ The list should hold every number from 1 to n exactly once, but one number shows
 - XOR way: x ^ x = 0 and x ^ 0 = x, so XOR-ing 1 … n with the list leaves repeating ^ missing. They differ in at least one bit; the lowest one splits every number into two groups, each holding one of them.
 - Better: a count array copiesOf with n + 1 slots (slot 0 stays empty). Brute: count every value with a second walk.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

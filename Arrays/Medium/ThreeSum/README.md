@@ -26,6 +26,6 @@ nums = [2, 4, -4, -3, 6, 0, -3, -3, 4] ->   [[-4, 0, 4], [-3, -3, 6]]   (the vid
 - Imports not allowed in your test? Drop `import java.util.*;` and write `java.util.` before `List`, `Set`, `HashSet`, `ArrayList`, `Arrays` and `Collections`.
 - The ladder: 2Sum finds a pair, 3Sum = fix one + Two Sum, 4Sum = fix two + Two Sum.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, Memory Pairs level 2, a mock interview with Mr. Tock, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, Memory Pairs level 2, a mock interview with Mr. Tock, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.

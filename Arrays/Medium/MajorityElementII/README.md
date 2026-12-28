@@ -27,6 +27,6 @@ Return every number that shows up more than ⌊n / 3⌋ times, in any order.
 - Order matters: check "same as A / same as B" before "zero votes", or one number can sit on both podiums (1 1 2 2 2 would give just [2]).
 - Better: a map from number to copies, add at `limit + 1` so it is added once. Brute: count every number with a second walk.
 
-Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code), or next to the video in the Kodee Practice Chrome extension (link in the video description).
+Practise it on **learnwithkiriti.com** (notes, code in 4 languages, a mock interview with Mr. Tock where you choose 5, 10 or 15 minutes like the video, Shelf Bot animates your own code).
 
 See the `pseudocode.md` in each folder. Every program was compiled, run and tested.
