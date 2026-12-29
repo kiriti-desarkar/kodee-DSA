@@ -66,6 +66,7 @@ Arrays/Easy/MajorityElement/
 | 33 | Maximum Product Subarray | [152](https://leetcode.com/problems/maximum-product-subarray/) | [Arrays/Medium/MaximumProductSubarray](Arrays/Medium/MaximumProductSubarray) | Carry the biggest and the smallest, One product from each end, Two loops (keep the product), Three loops |
 | 34 | Merge Sorted Array | [88](https://leetcode.com/problems/merge-sorted-array/) | [Arrays/Easy/MergeSortedArray](Arrays/Easy/MergeSortedArray) | Fill from the back, Helper list (fill from the front), Slide and insert |
 | 35 | Longest Consecutive Sequence | [128](https://leetcode.com/problems/longest-consecutive-sequence/) | [Hashing/LongestConsecutiveSequence](Hashing/LongestConsecutiveSequence) | Hash set (count from the first number of each streak), Sort and count, Search the list |
+| 36 | Longest Subarray with Sum K | [GfG](https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1) | [Hashing/LongestSubarraySumK](Hashing/LongestSubarraySumK) | One walk and a hash map (first place of every total), Sliding window (no negative numbers), Every start |
 
 New problems are added after each episode is released.
 
